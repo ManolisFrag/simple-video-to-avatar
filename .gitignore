@@ -1,0 +1,22 @@
+# Generated files — do not commit
+recorded_video.mp4
+avatar_video.mp4
+avatar_video2.mp4
+landmarks.json
+models/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+
+# macOS
+.DS_Store
